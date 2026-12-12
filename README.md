@@ -9,10 +9,6 @@
   Currently studying Software Engineering and continuously improving my technical skills.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MertKeskinn&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
-</p>
-
 ---
 
 ### 👨‍💻 About Me
