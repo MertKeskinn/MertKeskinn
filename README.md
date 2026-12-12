@@ -12,7 +12,7 @@
 
 ### 👨‍💻 Hakkımda
 
-- 🎓 İstanbul Sağlık ve Teknoloji Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim.
+- 🎓 Yazılım Mühendisliği 3. sınıf öğrencisiyim.
 - 💻 Yazılım geliştirme, programlama ve problem çözme alanlarıyla ilgileniyorum.
 - 🎮 Unity kullanarak 2D/3D oyun geliştirme projelerinde çalıştım.
 - 🧠 Algoritmalar, yazılım geliştirme prensipleri ve yeni teknolojiler öğrenmeye ilgi duyuyorum.
