@@ -1,4 +1,3 @@
-## Hi there 👋
 <h1 align="center">Merhaba, ben Muhammed Mert Keskin 👋</h1>
 
 <h3 align="center">Yazılım Mühendisliği Öğrencisi | Yazılım Geliştirici Adayı</h3>
