@@ -1,42 +1,46 @@
 ## Hi there 👋
+<h1 align="center">Merhaba, ben Muhammed Mert Keskin 👋</h1>
 
-<h1 align="center">Hi 👋, I'm Muhammed Mert Keskin</h1>
-<h3 align="center">Software Engineering Student | Aspiring Software Developer</h3>
+<h3 align="center">Yazılım Mühendisliği Öğrencisi | Yazılım Geliştirici Adayı</h3>
 
 <p align="center">
-  Passionate about software development, problem-solving and building creative projects.
+  Yazılım geliştirme, problem çözme ve yeni teknolojiler öğrenmeye ilgi duyuyorum.
   <br>
-  Currently studying Software Engineering and continuously improving my technical skills.
+  Kendimi sürekli geliştirerek öğrendiklerimi gerçek projelere dönüştürmeyi hedefliyorum.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=GITHUB_KULLANICI_ADIN&label=Profil%20Ziyaretleri&color=blueviolet&style=flat" alt="Profil Ziyaretleri" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Hakkımda
 
-- 🎓 3rd-year Software Engineering student at Istanbul Health and Technology University.
-- 💻 Interested in software development, programming and game development.
-- 🎮 Worked on 2D/3D game development projects using Unity.
-- 🧠 Interested in algorithms, problem-solving and learning new technologies.
-- 🚀 Always looking for opportunities to improve myself through practical projects.
-- 📍 Based in Istanbul, Türkiye.
+- 🎓 İstanbul Sağlık ve Teknoloji Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim.
+- 💻 Yazılım geliştirme, programlama ve problem çözme alanlarıyla ilgileniyorum.
+- 🎮 Unity kullanarak 2D/3D oyun geliştirme projelerinde çalıştım.
+- 🧠 Algoritmalar, yazılım geliştirme prensipleri ve yeni teknolojiler öğrenmeye ilgi duyuyorum.
+- 🚀 Teorik bilgilerimi uygulamalı projelerle geliştirmeyi hedefliyorum.
+- 📍 İstanbul, Türkiye.
 
 ---
 
-### 🛠️ Languages & Technologies
+### 🛠️ Teknolojiler ve Araçlar
 
-**Programming Languages**
+**Programlama Dilleri**
 
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,python,cs" />
 </p>
 
-**Web Development**
+**Web Teknolojileri**
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
-**Tools & Platforms**
+**Geliştirme Araçları**
 
 <p>
   <img src="https://skillicons.dev/icons?i=unity,git,github,vscode,visualstudio" />
@@ -44,71 +48,56 @@
 
 ---
 
-### 📂 Featured Projects
+### 📂 Projelerim
 
-🎮 **Nest Bound — Unity Game Project**
-- 2D/3D game development project.
-- Game mechanics, story design and system planning.
-- Game Design Document (GDD) preparation.
-- Unity and C# scripting.
+🎮 **Nest Bound – Unity Oyun Projesi**
+- Unity kullanılarak geliştirilen 2D/3D oyun projesi.
+- Oyun mekanikleri ve sistemlerinin tasarlanması.
+- Oyun Tasarım Dokümanı (GDD) hazırlanması.
+- C# ile oyun içi script geliştirme.
 
-📚 **Library Management System**
-- Library automation application.
-- Book, member and borrowing management.
-- Basic CRUD operations and data management.
+📚 **Kütüphane Yönetim Sistemi**
+- Kitap, üye ve ödünç alma işlemlerini yöneten otomasyon uygulaması.
+- Temel CRUD işlemleri.
+- Veri yönetimi ve kayıt işlemleri.
 
-🌐 **Personal Website**
-- Personal introduction website.
-- Built using HTML and CSS.
-- Focused on basic web development and design.
-
----
-
-### 🌱 Currently Learning
-
-- Git & GitHub
-- SQL & Database Management
-- Software Development Principles
-- Web Development
+🌐 **Kişisel Web Sitesi**
+- HTML ve CSS kullanılarak geliştirilen tanıtım sitesi.
+- Temel web tasarımı ve sayfa düzeni.
 
 ---
 
-### 📊 GitHub Statistics
+### 🌱 Şu Anda Öğrendiklerim
+
+- Git ve GitHub
+- SQL ve Veritabanı Yönetimi
+- Yazılım Geliştirme Prensipleri
+- Web Geliştirme
+
+---
+
+### 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MertKeskinn&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MertKeskinn&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=GITHUB_KULLANICI_ADIN&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_KULLANICI_ADIN&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
 
-### 🤝 Connect With Me
+### 📫 İletişim
 
 <p>
   <a href="mailto:mmert.keskn@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/E--posta-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/GITHUB_KULLANICI_ADIN">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
+---
+
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
+  <i>"Her satır kod, daha iyi bir geliştirici olma yolunda atılan bir adımdır."</i>
 </p>
-
-
-<!--
-**MertKeskinn/MertKeskinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
