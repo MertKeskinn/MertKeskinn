@@ -92,7 +92,3 @@
 </p>
 
 ---
-
-<p align="center">
-  <i>"Her satır kod, daha iyi bir geliştirici olma yolunda atılan bir adımdır."</i>
-</p>
