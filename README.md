@@ -13,10 +13,9 @@
 ### 👨‍💻 Hakkımda
 
 - 🎓 Yazılım Mühendisliği 3. sınıf öğrencisiyim.
-- 💻 Yazılım geliştirme, programlama ve problem çözme alanlarıyla ilgileniyorum.
-- 🎮 Unity kullanarak 2D/3D oyun geliştirme projelerinde çalıştım.
+- ☕ Java ve PostgreSQL ile masaüstü/terminal uygulamaları geliştiriyorum.
+- 🎮 Unity ve C# ile oyun geliştirme projelerinde çalışıyorum.
 - 🧠 Algoritmalar, yazılım geliştirme prensipleri ve yeni teknolojiler öğrenmeye ilgi duyuyorum.
-- 🚀 Teorik bilgilerimi uygulamalı projelerle geliştirmeyi hedefliyorum.
 - 📍 İstanbul, Türkiye.
 
 ---
@@ -26,56 +25,46 @@
 **Programlama Dilleri**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,cs" />
+  <img src="https://skillicons.dev/icons?i=java,cs,cpp,python" />
 </p>
 
-**Web Teknolojileri**
+**Web ve Veritabanı**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,postgres" />
 </p>
 
 **Geliştirme Araçları**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=unity,git,github,vscode,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=unity,maven,git,github,vscode,visualstudio" />
 </p>
 
 ---
 
 ### 📂 Projelerim
 
-🎮 **Nest Bound – Unity Oyun Projesi**
-- Unity kullanılarak geliştirilen 2D/3D oyun projesi.
-- Oyun mekanikleri ve sistemlerinin tasarlanması.
-- Oyun Tasarım Dokümanı (GDD) hazırlanması.
-- C# ile oyun içi script geliştirme.
-
-📚 **Kütüphane Yönetim Sistemi**
-- Kitap, üye ve ödünç alma işlemlerini yöneten otomasyon uygulaması.
-- Temel CRUD işlemleri.
-- Veri yönetimi ve kayıt işlemleri.
-
-🌐 **Kişisel Web Sitesi**
-- HTML ve CSS kullanılarak geliştirilen tanıtım sitesi.
-- Temel web tasarımı ve sayfa düzeni.
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| 📚 [**Kütüphane Yönetim Sistemi**](https://github.com/MertKeskinn/library-management) | Kitap, üye ve ödünç işlemlerini yöneten terminal uygulaması: CRUD işlemleri, iade takibi, geciken kitaplar ve ödünç geçmişi. | Java 21 · PostgreSQL · Maven · JUnit |
+| 🎮 [**Nestbound**](https://github.com/MertKeskinn/Nestbound) | Unity ile geliştirdiğim oyun projesi. Oyun mekanikleri, sistem tasarımı ve Oyun Tasarım Dokümanı (GDD). *Geliştirme aşamasında.* | Unity 6 · C# · URP |
+| 🎄 [**Yılbaşı Sitesi**](https://github.com/MertKeskinn/yilbasi-site) · [🔗 Canlı](https://mertkeskinn.github.io/yilbasi-site/) | Film ve dizi önerilerinden oluşan, yılbaşı temalı tek sayfalık web sitesi. | HTML · CSS · JavaScript |
 
 ---
 
 ### 🌱 Şu Anda Öğrendiklerim
 
-- Git ve GitHub
-- SQL ve Veritabanı Yönetimi
-- Yazılım Geliştirme Prensipleri
-- Web Geliştirme
+- SQL ve veritabanı tasarımı
+- Yazılım geliştirme prensipleri (OOP, katmanlı mimari)
+- Web geliştirme
+- Git ve GitHub iş akışları
 
 ---
 
 ### 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MertKeskinn&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MertKeskinn&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://streak-stats.demolab.com?user=MertKeskinn&theme=tokyonight&hide_border=true&locale=tr" height="165"/>
 </p>
 
 ---
@@ -90,5 +79,3 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
-
----
